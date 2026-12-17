@@ -31,7 +31,7 @@ toolkit designed for Android Termux.
 
 Clone the repository:
 
-    git clone https://github.com/X7Shafin/X7SHAFIN-WIFI-TOOLKIT.git
+    git clone https://github.com/X7Shafin/X7SHAFIN-WIFI-TOOLKIT-.git
 
 Enter the project directory:
 
