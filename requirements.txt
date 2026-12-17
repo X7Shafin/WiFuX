@@ -1,0 +1,3 @@
+# X7SHAFIN WIFI SECURITY TOOLKIT
+# Version: 2.0
+# No external Python packages required.
