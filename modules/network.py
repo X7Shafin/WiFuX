@@ -74,4 +74,4 @@ def dns_lookup(hostname):
         print("DNS lookup failed.")
 
     except Exception as error:
-        print(f"Error: {error}")kooks
+        print(f"Error: {error}")
