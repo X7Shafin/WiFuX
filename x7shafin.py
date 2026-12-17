@@ -81,4 +81,4 @@ if __name__ == "__main__":
         main()
     except KeyboardInterrupt:
         print("\n\nProgram stopped.")
-        sys.exit(0)w
+        sys.exit(0)
