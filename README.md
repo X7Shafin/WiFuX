@@ -170,10 +170,10 @@ WiFuX is provided for educational and authorized penetration testing purposes on
 
 | Platform | Link |
 |---|---|
-| GitHub | [msrofficial](https://github.com/X7Shafin) |
-| Facebook | [sakibur.msr](https://www.facebook.com/share/18zJYPcozS/) |
-| Instagram | [msr.sakibur](https://instagram.com/shafin_khan) |
-| Telegram | [@msrofficial](https://t.me/GhostX_Hacker) |
+| GitHub | [Shafin Khan](https://github.com/X7Shafin) |
+| Facebook | [Shafin Bro](https://www.facebook.com/share/18zJYPcozS/) |
+| Instagram | [Shafin Khan](https://instagram.com/shafin_khan) |
+| Telegram | [@GhostX_Hackerw](https://t.me/GhostX_Hacker) |
 | Website | [ghostxhacker.com](https://ghostxhacker.com) |
 
 
