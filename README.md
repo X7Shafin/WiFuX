@@ -35,7 +35,7 @@ Clone the repository:
 
 Enter the project directory:
 
-    cd X7SHAFIN-WIFI-TOOLKIT
+    cd X7SHAFIN-WIFI-TOOLKIT-
 
 Give execution permission:
 
@@ -51,7 +51,7 @@ Run installer:
 
 ## Project Structure
 
-    X7SHAFIN-WIFI-TOOLKIT/
+    X7SHAFIN-WIFI-TOOLKIT-/
     ├── x7shafin.py
     ├── install.sh
     ├── requirements.txt
