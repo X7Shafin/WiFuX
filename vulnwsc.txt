@@ -27,6 +27,7 @@ Archer VR300 1.20
 Archer VR400 3.0
 Archer VR2100 1.0
 Archer C6(US) 6.0
+Archer C6 6.0
 B-LINK 123456
 Belkin AP EV-2012-09-01
 DAP-1360 DAP-1360
